@@ -1,0 +1,8 @@
+B101|Java: The Complete Reference|Programming
+B102|Data Structures and Algorithms|Computer Science
+B103|Database System Concepts|Computer Science
+B104|Operating Systems|Core CS
+B105|Computer Networks|Networking
+1234|Harry Potter|Friction Story
+7635|Breaking Bad|Friction Story
+5634|One Piece|Friction Story.  

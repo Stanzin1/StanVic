@@ -1,0 +1,4 @@
+Stan|Harry Potter (1234)|2026-10-30|2026-11-13
+Stan|Computer Networks (B105)|2026-10-30|2026-11-13
+Stan|Data Structures and Algorithms (B102)|2026-10-10|2026-10-13
+Ranger|Operating Systems (B104)|2026-10-30|2026-11-13  

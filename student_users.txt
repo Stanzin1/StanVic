@@ -1,0 +1,2 @@
+Stan|Stan@8082|Stanzin Rabga|UIET|B.Tech CSE|UG9801|1234567890|rabga@gmail.com|Male
+Ranger|Ranger123|Vikey MInj|UIET|B.Tech CSE|UG6201|0987654321|Vikey@gmail.com|Male
